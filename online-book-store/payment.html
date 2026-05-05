@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout - BookNest</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+      <div class="navbar-container">
+        <div class="navbar-logo">
+          <i class="fas fa-book-open"></i>
+          <span>BookNest</span>
+        </div>
+        <nav class="navbar-menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalog.html">Books Catalog</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="login.html">Log In</a></li>
+            <li><a href="registration.html">Register</a></li>
+            <li><a href="payment.html" class="active">Checkout</a></li>
+          </ul>
+        </nav>
+        <div class="navbar-icons">
+          <a href="cart.html" class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Checkout Content -->
+    <section class="checkout-section">
+      <div class="container">
+        <div class="page-header">
+          <h1>Checkout</h1>
+          <p>Complete your purchase securely</p>
+        </div>
+
+        <div class="checkout-wrapper">
+          <!-- Checkout Form -->
+          <main class="checkout-form">
+            <div class="checkout-step">
+              <div class="step-header">
+                <span class="step-number">1</span>
+                <h2>Shipping Address</h2>
+              </div>
+              <form>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="fname">First Name</label>
+                    <input type="text" id="fname" placeholder="John" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="lname">Last Name</label>
+                    <input type="text" id="lname" placeholder="Doe" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="john@example.com"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    placeholder="(555) 123-4567"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="address">Street Address</label>
+                  <input
+                    type="text"
+                    id="address"
+                    placeholder="123 Main Street"
+                    required
+                  />
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="city">City</label>
+                    <input
+                      type="text"
+                      id="city"
+                      placeholder="New York"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="state">State</label>
+                    <input type="text" id="state" placeholder="NY" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="zip">ZIP Code</label>
+                    <input type="text" id="zip" placeholder="10001" required />
+                  </div>
+                </div>
+              </form>
+            </div>
+
+            <div class="checkout-step">
+              <div class="step-header">
+                <span class="step-number">2</span>
+                <h2>Shipping Method</h2>
+              </div>
+              <div class="shipping-options">
+                <label class="shipping-option">
+                  <input
+                    type="radio"
+                    name="shipping"
+                    value="standard"
+                    checked
+                  />
+                  <div class="option-content">
+                    <span class="option-title">Standard Shipping</span>
+                    <span class="option-time">2-3 business days</span>
+                  </div>
+                  <span class="option-price">Free</span>
+                </label>
+                <label class="shipping-option">
+                  <input type="radio" name="shipping" value="express" />
+                  <div class="option-content">
+                    <span class="option-title">Express Shipping</span>
+                    <span class="option-time">1 business day</span>
+                  </div>
+                  <span class="option-price">$9.99</span>
+                </label>
+                <label class="shipping-option">
+                  <input type="radio" name="shipping" value="overnight" />
+                  <div class="option-content">
+                    <span class="option-title">Overnight Shipping</span>
+                    <span class="option-time">Next business day</span>
+                  </div>
+                  <span class="option-price">$19.99</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="checkout-step">
+              <div class="step-header">
+                <span class="step-number">3</span>
+                <h2>Payment Method</h2>
+              </div>
+              <div class="payment-tabs">
+                <input
+                  type="radio"
+                  id="credit-card"
+                  name="payment-method"
+                  value="credit-card"
+                  checked
+                />
+                <label for="credit-card">Credit Card</label>
+
+                <input
+                  type="radio"
+                  id="paypal"
+                  name="payment-method"
+                  value="paypal"
+                />
+                <label for="paypal">PayPal</label>
+              </div>
+
+              <div id="credit-card-form" class="payment-form">
+                <div class="form-group">
+                  <label for="card-name">Cardholder Name</label>
+                  <input
+                    type="text"
+                    id="card-name"
+                    placeholder="John Doe"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="card-number">Card Number</label>
+                  <input
+                    type="text"
+                    id="card-number"
+                    placeholder="1234 5678 9012 3456"
+                    required
+                  />
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="expiry">Expiry Date</label>
+                    <input
+                      type="text"
+                      id="expiry"
+                      placeholder="MM/YY"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="cvv">CVV</label>
+                    <input type="text" id="cvv" placeholder="123" required />
+                  </div>
+                </div>
+
+                <div class="form-checkbox">
+                  <label>
+                    <input type="checkbox" checked />
+                    Save this card for future purchases
+                  </label>
+                </div>
+              </div>
+
+              <div id="paypal-form" class="payment-form" style="display: none">
+                <p>
+                  You will be redirected to PayPal to complete your purchase
+                  securely.
+                </p>
+                <button type="button" class="btn btn-paypal">
+                  <i class="fab fa-paypal"></i>
+                  Pay with PayPal
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+              Place Order
+            </button>
+          </main>
+
+          <!-- Order Summary -->
+          <aside class="order-summary">
+            <div class="summary-card">
+              <h3>Order Summary</h3>
+
+              <div class="summary-item">
+                <span>Subtotal</span>
+                <span>$0.00</span>
+              </div>
+              <div class="summary-item">
+                <span>Shipping</span>
+                <span>$0.00</span>
+              </div>
+              <div class="summary-item">
+                <span>Tax</span>
+                <span>$0.00</span>
+              </div>
+
+              <div class="summary-divider"></div>
+
+              <div class="summary-total">
+                <span>Total</span>
+                <span>$0.00</span>
+              </div>
+            </div>
+
+            <div class="summary-card">
+              <h3>Trust Badges</h3>
+              <div class="trust-badges">
+                <div class="badge">
+                  <i class="fas fa-lock"></i>
+                  <span>SSL Secure</span>
+                </div>
+                <div class="badge">
+                  <i class="fas fa-shield-alt"></i>
+                  <span>Money Back</span>
+                </div>
+                <div class="badge">
+                  <i class="fas fa-check-circle"></i>
+                  <span>Verified</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>BookNest</h3>
+            <p>
+              Your trusted online bookstore with a passion for great stories.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="catalog.html">Books Catalog</a></li>
+              <li><a href="cart.html">Shopping Cart</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Account</h4>
+            <ul>
+              <li><a href="login.html">Log In</a></li>
+              <li><a href="registration.html">Register</a></li>
+              <li><a href="#">My Orders</a></li>
+              <li><a href="#">Wishlist</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 BookNest. All rights reserved. |
+            <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Payment method toggle
+      document
+        .querySelectorAll('input[name="payment-method"]')
+        .forEach((input) => {
+          input.addEventListener("change", function () {
+            document.getElementById("credit-card-form").style.display =
+              this.value === "credit-card" ? "block" : "none";
+            document.getElementById("paypal-form").style.display =
+              this.value === "paypal" ? "block" : "none";
+          });
+        });
+    </script>
+  </body>
+</html>

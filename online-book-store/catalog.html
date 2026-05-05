@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books Catalog - BookNest</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="navbar-container">
+      <div class="navbar-logo">
+        <i class="fas fa-book-open"></i>
+        <span>BookNest</span>
+      </div>
+      <nav class="navbar-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalog.html" class="active">Books Catalog</a></li>
+          <li><a href="cart.html">Shopping Cart</a></li>
+          <li><a href="login.html">Log In</a></li>
+          <li><a href="registration.html">Register</a></li>
+          <li><a href="payment.html">Checkout</a></li>
+        </ul>
+      </nav>
+      <div class="navbar-icons">
+        <a href="cart.html" class="cart-icon">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Content -->
+  <section class="catalog-section">
+    <div class="container">
+      <div class="page-header">
+        <h1>Books Catalog</h1>
+        <p>Explore our complete collection of amazing books</p>
+      </div>
+
+      <div class="catalog-wrapper">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <div class="filter-group">
+            <h3>Categories</h3>
+            <label><input type="checkbox"> Romance</label>
+            <label><input type="checkbox"> Science Fiction</label>
+            <label><input type="checkbox"> Adventure</label>
+            <label><input type="checkbox"> Mystery</label>
+            <label><input type="checkbox"> Self-Help</label>
+          </div>
+          <div class="filter-group">
+            <h3>Price Range</h3>
+            <label><input type="radio" name="price"> Under $10</label>
+            <label><input type="radio" name="price"> $10 - $20</label>
+            <label><input type="radio" name="price"> $20 - $30</label>
+            <label><input type="radio" name="price"> Over $30</label>
+          </div>
+          <div class="filter-group">
+            <h3>Rating</h3>
+            <label><input type="checkbox"> ★★★★★ 5 Stars</label>
+            <label><input type="checkbox"> ★★★★ 4+ Stars</label>
+            <label><input type="checkbox"> ★★★ 3+ Stars</label>
+          </div>
+        </aside>
+
+        <!-- Books Grid -->
+        <main class="books-grid">
+          <div class="book-card">
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3>The Midnight Library</h3>
+            <p class="author">Matt Haig</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(324 reviews)</span>
+            </div>
+            <p class="price">$16.99</p>
+            <button class="btn btn-small">Add to Cart</button>
+          </div>
+
+          <div class="book-card">
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3>Lessons in Chemistry</h3>
+            <p class="author">Bonnie Garmus</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(512 reviews)</span>
+            </div>
+            <p class="price">$18.99</p>
+            <button class="btn btn-small">Add to Cart</button>
+          </div>
+
+          <div class="book-card">
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3>The Silent Patient</h3>
+            <p class="author">Alex Michaelides</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(678 reviews)</span>
+            </div>
+            <p class="price">$15.99</p>
+            <button class="btn btn-small">Add to Cart</button>
+          </div>
+
+          <div class="book-card">
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3>Daisy Jones & The Six</h3>
+            <p class="author">Taylor Jenkins Reid</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(445 reviews)</span>
+            </div>
+            <p class="price">$17.99</p>
+            <button class="btn btn-small">Add to Cart</button>
+          </div>
+
+          <div class="book-card">
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3>The Song of Achilles</h3>
+            <p class="author">Madeline Miller</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(891 reviews)</span>
+            </div>
+            <p class="price">$14.99</p>
+            <button class="btn btn-small">Add to Cart</button>
+          </div>
+
+          <div class="book-card">
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3>Circe</h3>
+            <p class="author">Madeline Miller</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(756 reviews)</span>
+            </div>
+            <p class="price">$17.49</p>
+            <button class="btn btn-small">Add to Cart</button>
+          </div>
+
+          <div class="book-card">
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3>The Seven Husbands</h3>
+            <p class="author">Taylor Jenkins Reid</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(623 reviews)</span>
+            </div>
+            <p class="price">$19.99</p>
+            <button class="btn btn-small">Add to Cart</button>
+          </div>
+
+          <div class="book-card">
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3>Atomic Habits</h3>
+            <p class="author">James Clear</p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(1,032 reviews)</span>
+            </div>
+            <p class="price">$18.99</p>
+            <button class="btn btn-small">Add to Cart</button>
+          </div>
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>BookNest</h3>
+          <p>Your trusted online bookstore with a passion for great stories.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalog.html">Books Catalog</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="login.html">Log In</a></li>
+            <li><a href="registration.html">Register</a></li>
+            <li><a href="#">My Orders</a></li>
+            <li><a href="#">Wishlist</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 BookNest. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
+</body>
+</html>

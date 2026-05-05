@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart - BookNest</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+      <div class="navbar-container">
+        <div class="navbar-logo">
+          <i class="fas fa-book-open"></i>
+          <span>BookNest</span>
+        </div>
+        <nav class="navbar-menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalog.html">Books Catalog</a></li>
+            <li><a href="cart.html" class="active">Shopping Cart</a></li>
+            <li><a href="login.html">Log In</a></li>
+            <li><a href="registration.html">Register</a></li>
+            <li><a href="payment.html">Checkout</a></li>
+          </ul>
+        </nav>
+        <div class="navbar-icons">
+          <a href="cart.html" class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Shopping Cart Content -->
+    <section class="cart-section">
+      <div class="container">
+        <div class="page-header">
+          <h1>Shopping Cart</h1>
+          <p>Review and manage your selected books</p>
+        </div>
+
+        <div class="cart-wrapper">
+          <!-- Cart Items -->
+          <main class="cart-items">
+            <div class="cart-message">
+              <i class="fas fa-shopping-cart"></i>
+              <p>Your cart is currently empty</p>
+              <a href="catalog.html" class="btn btn-primary"
+                >Continue Shopping</a
+              >
+            </div>
+          </main>
+
+          <!-- Cart Summary -->
+          <aside class="cart-summary">
+            <div class="summary-card">
+              <h3>Order Summary</h3>
+
+              <div class="summary-row">
+                <span>Subtotal</span>
+                <span>$0.00</span>
+              </div>
+
+              <div class="summary-row">
+                <span>Shipping</span>
+                <span>$0.00</span>
+              </div>
+
+              <div class="summary-row">
+                <span>Tax</span>
+                <span>$0.00</span>
+              </div>
+
+              <div class="summary-divider"></div>
+
+              <div class="summary-total">
+                <span>Total</span>
+                <span>$0.00</span>
+              </div>
+
+              <div class="promo-code">
+                <input type="text" placeholder="Enter promo code" />
+                <button class="btn btn-small">Apply</button>
+              </div>
+
+              <a href="payment.html" class="btn btn-primary btn-block"
+                >Proceed to Checkout</a
+              >
+              <a href="catalog.html" class="btn btn-secondary btn-block"
+                >Continue Shopping</a
+              >
+            </div>
+
+            <div class="summary-card">
+              <h3>Shipping Information</h3>
+              <p>
+                <i class="fas fa-truck"></i> Free shipping on orders over $50
+              </p>
+              <p>
+                <i class="fas fa-clock"></i> Standard delivery 2-3 business days
+              </p>
+              <p><i class="fas fa-undo"></i> 30-day returns policy</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>BookNest</h3>
+            <p>
+              Your trusted online bookstore with a passion for great stories.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="catalog.html">Books Catalog</a></li>
+              <li><a href="cart.html">Shopping Cart</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Account</h4>
+            <ul>
+              <li><a href="login.html">Log In</a></li>
+              <li><a href="registration.html">Register</a></li>
+              <li><a href="#">My Orders</a></li>
+              <li><a href="#">Wishlist</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 BookNest. All rights reserved. |
+            <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
